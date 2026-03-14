@@ -37,8 +37,8 @@ import { useChatListStore } from './../store/chatList';
 import '../../iconfront/iconfont.css';
 
 const openai = new OpenAI({
-        baseURL: 'https://api.deepseek.com',
-        apiKey: "sk-942abea70c244ab7b4c356a0bbb48214",
+        baseURL: import.meta.env.VITE_DEEPSEEK_BASE_URL || 'https://api.deepseek.com',
+        apiKey: import.meta.env.VITE_DEEPSEEK_API_KEY,
         dangerouslyAllowBrowser: true
 });
 
