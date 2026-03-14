@@ -1,0 +1,30 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "11195026",
+      "name": "发送",
+      "font_class": "fasong",
+      "unicode": "e65e",
+      "unicode_decimal": 58974
+    },
+    {
+      "icon_id": "11748374",
+      "name": "回形针",
+      "font_class": "huixingzhen",
+      "unicode": "e639",
+      "unicode_decimal": 58937
+    },
+    {
+      "icon_id": "24202605",
+      "name": "删 除 ",
+      "font_class": "top",
+      "unicode": "e608",
+      "unicode_decimal": 58888
+    }
+  ]
+}
